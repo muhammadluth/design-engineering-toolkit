@@ -1,5 +1,14 @@
 name: Package plugin
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'sources.lock.json'
+      - 'upstream/**'
+      - '.github/workflows/release.yml'
+      - 'scripts/build.py'
+      - 'scripts/validate.py'
+      - 'plugin.json'
   workflow_dispatch:
 permissions:
   contents: read
