@@ -2,25 +2,25 @@
   "schema": 1,
   "sources": {
     "design-reference-library": {
-      "commit": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+      "commit": "f263c872e7ca1d41581cfee762df0017ce9018cc",
       "files": 219,
       "path": ".",
       "repo": "voltagent/awesome-design-md",
-      "sha256": "3232f6713d1197689b1e81d681b7ac2eaf96a9fb0138ddd481662833df90f61d"
+      "sha256": "b27434975302edbde8180906cee0f249620971b89422b2b1d3abee949a17569e"
     },
     "frontend-design": {
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "files": 2,
       "path": "skills/frontend-design",
       "repo": "anthropics/skills",
       "sha256": "47454eb43afe0e5963022d4b0d9854a4f8e969e6033827d9cc4c7580835b1f2e"
     },
     "playwright-cli": {
-      "commit": "bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2",
+      "commit": "9d4d8e9a9070b2cb3438e64477b2f2674f52bce0",
       "files": 11,
       "path": "skills/playwright-cli",
       "repo": "microsoft/playwright-cli",
-      "sha256": "e97e52c00533d9655b7ee13efd7fca47a474670e8fe15e73178e2bf64ef65532"
+      "sha256": "150ff0a6d0d45d47e22056f3d597d407946c2afe01bfa6f7e32cf9c40688578f"
     },
     "taste-skill": {
       "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
@@ -30,7 +30,7 @@
       "sha256": "4fa09b34116dabe00a6725ce9b701ada7aeca711b2ea39d22961ab8c926f68f1"
     },
     "web-design-guidelines": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "files": 2,
       "path": "skills/web-design-guidelines",
       "repo": "vercel-labs/agent-skills",
